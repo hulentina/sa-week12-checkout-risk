@@ -16,3 +16,4 @@
 | Артефакт | [E-03, фрагмент семинарского скриншота](../evidence/E-03.png). |
 
 [Спецификация исправления](spec.md)
+[Задача на GitHub №1](https://github.com/hulentina/sa-week12-checkout-risk/issues/1)
